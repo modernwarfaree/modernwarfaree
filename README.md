@@ -3,7 +3,7 @@
 ew ew squish it
 <br>
 
-<img src="roach.gif" width="420"/>
+<img src="roach.gif" width="700"/>
 
 <br><br>
 
