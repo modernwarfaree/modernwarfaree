@@ -1,4 +1,4 @@
-<div align="center">
+<div align="left">
 
 ew squish it ew kill it
 <br>
