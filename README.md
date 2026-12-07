@@ -3,7 +3,7 @@
 Gary "Roach" Sanderson
 <br>
 
-<img src="roach.gif" width="650"/>
+<img src="roach.gif" width="2000"/>
 
 <br><br>
 
